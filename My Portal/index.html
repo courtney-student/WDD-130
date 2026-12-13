@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WDD130 | My Web Development Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+       <h1>Courtney's Web Developement Portfolio</h1> 
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+             <li><a href="about.html">About Me</a></li>
+            <li><a href="wwr/index.html">WWR</a></li>
+            <li><a href="ice.html">ICE</a></li>
+        </ul>
+    </nav>
+    </header>
+    <main>
+        <div class="hero">
+            <h2>Welcome to My Portfolio</h2>
+            <p>Welcome to my WDD130 portfolio! This website is a place where I showcase my work, 
+                share what I have learned, and document my progress throughout my web development journey. 
+                Throughout this course, I am learning how to build websites using HTML and CSS, create organized 
+                layouts, and bring my ideas to life through design. You can explore my class projects, 
+                check out my learning challenges, and learn more about me on my About Me page. 
+                I hope you enjoy exploring my work and seeing how my skills grow as I continue learning and 
+                creating new projects!</p>
+             </div>
+        <section class="section" id="projects">
+            <div class="section-heading">
+                <p class="eyebrow">EXPLORE</p>
+
+                <h2>What you can find here</h2>
+
+                <p>This portal brings my class work together in one place.</p>
+            </div>
+
+            <div class="card-grid">
+
+                <article class="project-card">
+                    <span class="card-number">01</span>
+
+                    <h3>Web and Web Design</h3>
+
+                    <p>
+                        Visit my rafting website project and see how I use HTML
+                        and CSS to create a multi-page website.
+                    </p>
+
+                    <a href="wwr/index.html">
+                        Visit WWR <span aria-hidden="true">→</span>
+                    </a>
+                </article>
+
+                <article class="project-card">
+                    <span class="card-number">02</span>
+
+                    <h3>In-Class Exercises</h3>
+
+                    <p>
+                        Browse my ICE practice activities and the skills I am
+                        building with each challenge.
+                    </p>
+
+                    <a href="ice.html">
+                        Explore ICE <span aria-hidden="true">→</span>
+                    </a>
+                </article>
+
+                <article class="project-card">
+                    <span class="card-number">03</span>
+
+                    <h3>About Me</h3>
+
+                    <p>
+                        Learn a little about me, my interests, and what I hope
+                        to learn in this course.
+                    </p>
+
+                    <a href="about.html">
+                        Meet Courtney <span aria-hidden="true">→</span>
+                    </a>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="section learning-section">
+            <div class="section-heading">
+                <p class="eyebrow">MY PROCESS</p>
+
+                <h2>How I approach a project</h2>
+
+                <p>
+                    I am learning to break bigger tasks into smaller,
+                    more manageable steps.
+                </p>
+            </div>
+
+            <ul class="steps-list">
+                <li>
+                    <span class="step-dot">1</span>
+
+                    <div>
+                        <h3>Plan the page</h3>
+
+                        <p>
+                            Sketch the layout and decide what information
+                            visitors need.
+                        </p>
+                    </div>
+                </li>
+
+                <li>
+                    <span class="step-dot">2</span>
+
+                    <div>
+                        <h3>Build with HTML</h3>
+
+                        <p>
+                            Use meaningful elements to organize headings,
+                            paragraphs, links, and content.
+                        </p>
+                    </div>
+                </li>
+
+                <li>
+                    <span class="step-dot">3</span>
+
+                    <div>
+                        <h3>Style with CSS</h3>
+
+                        <p>
+                            Choose colors, spacing, fonts, and layouts that
+                            make the page easy to use.
+                        </p>
+                    </div>
+                </li>
+            </ol>
+        </section>
+
+        <section class="section skills-section">
+            <div class="section-heading">
+                <p class="eyebrow">CURRENT FOCUS</p>
+
+                <h2>Skills I am practicing</h2>
+            </div>
+
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col">Skill</th>
+                            <th scope="col">What I am practicing</th>
+                            <th scope="col">Where to look</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>HTML</td>
+                            <td>Organizing content with semantic elements</td>
+                            <td><a href="ice.html">ICE page</a></td>
+                        </tr>
+
+                        <tr>
+                            <td>CSS</td>
+                            <td>Styling colors, spacing, and page layouts</td>
+                            <td><a href="index.html#projects">Project cards</a></td>
+                        </tr>
+
+                        <tr>
+                            <td>Web design</td>
+                            <td>Making pages clear and easy to navigate</td>
+                            <td><a href="wwr/index.html">WWR project</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="section contact-section">
+            <div class="contact-copy">
+                <p class="eyebrow">SAY HELLO</p>
+
+                <h2>What are you learning?</h2>
+            </div>
+
+            <form class="contact-form" action="#" method="get">
+
+                <label for="visitor-name">Your name</label>
+                <input
+                    type="text"
+                    id="visitor-name"
+                    name="visitor-name"
+                    placeholder="Enter your name"
+                >
+
+                <label for="visitor-email">Your email</label>
+                <input
+                    type="email"
+                    id="visitor-email"
+                    name="visitor-email"
+                    placeholder="you@example.com"
+                >
+
+                <label for="learning-topic">What are you learning?</label>
+
+                <select id="learning-topic" name="learning-topic">
+                    <option value="html">HTML</option>
+                    <option value="css">CSS</option>
+                    <option value="design">Web design</option>
+                    <option value="other">Something else</option>
+                </select>
+
+                <label for="visitor-message">A short message</label>
+
+                <textarea
+                    id="visitor-message"
+                    name="visitor-message"
+                    rows="4"
+                    placeholder="Write a few words..."
+                ></textarea>
+
+                <button class="button button-primary" type="submit">
+                    Submit form
+                </button>
+
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>© 2026 Courtney Berry | WDD130 Web Development Portfolio</p>
+    </footer>
+</body>
+</html>
